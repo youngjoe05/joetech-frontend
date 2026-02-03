@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Joetech Admin Panel</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Joetech Admin Panel</h1>
+      <button id="logoutBtn">Logout</button>
+    </header>
+
+    <nav>
+      <ul>
+        <li><button onclick="showSection('funds')">Funding Requests</button></li>
+        <li><button onclick="showSection('orders')">Orders</button></li>
+      </ul>
+    </nav>
+
+    <main>
+      <!-- Funding Requests -->
+      <section id="funds" class="section">
+        <h2>Funding Requests</h2>
+        <table border="1" id="fundTable">
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>User</th>
+              <th>Amount</th>
+              <th>Method</th>
+              <th>Reference</th>
+              <th>Status</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </section>
+
+      <!-- Orders -->
+      <section id="orders" class="section" style="display:none;">
+        <h2>All Orders</h2>
+        <table border="1" id="ordersTable">
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>User</th>
+              <th>Service</th>
+              <th>Quantity</th>
+              <th>Link</th>
+              <th>Price</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </section>
+    </main>
+  </div>
+
+  <script src="js/admin.js"></script>
+</body>
+</html>

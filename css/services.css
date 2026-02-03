@@ -1,0 +1,52 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+}
+
+.menu {
+  width: 220px;
+  height: 100vh;
+  background: #0d1b2a;
+  color: white;
+  position: fixed;
+  padding: 20px;
+}
+
+.menu a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  margin: 15px 0;
+}
+
+.menu a.active {
+  font-weight: bold;
+  color: #4cc9f0;
+}
+
+.container {
+  margin-left: 240px;
+  padding: 30px;
+  max-width: 500px;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: #4361ee;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.price {
+  font-size: 18px;
+  font-weight: bold;
+}

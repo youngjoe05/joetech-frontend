@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Wallet | JoeTech</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <h1>Wallet</h1>
+  <nav>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="wallet.html" class="active">Wallet</a>
+    <a href="profile.html">Profile</a>
+    <a href="services.html">Services</a>
+    <a href="#" id="logoutBtn">Logout</a>
+  </nav>
+</header>
+
+<main>
+  <section class="wallet-section">
+    <h2>Wallet Balance</h2>
+    <p id="balance">Loading...</p>
+  </section>
+
+  <section class="wallet-section">
+    <h2>Fund Wallet</h2>
+    <p>
+      Transfer money to our Palmpay account: <strong>8167114310</strong><br>
+      Account Name: <strong>Nwakaego Benice Kalu</strong><br>
+      <em>Note:</em> Every deposit will be charged a service fee of <strong>₦50</strong>. 
+      For example, if you send ₦500, only ₦450 will be credited to your wallet after approval.
+    </p>
+
+    <form id="fundForm" enctype="multipart/form-data">
+      <input type="number" id="amount" placeholder="Amount in ₦" required>
+      <input type="text" id="method" placeholder="Payment Method (e.g., Palmpay)" required>
+      <input type="text" id="reference" placeholder="Transaction Reference" required>
+      <input type="file" id="proof" accept="image/*,application/pdf" required>
+      <button type="submit">Submit Request</button>
+    </form>
+    <p id="fundMsg"></p>
+  </section>
+
+  <section class="wallet-section">
+    <h2>My Funding Requests</h2>
+    <ul id="fundingRequests">
+      <li>Loading...</li>
+    </ul>
+  </section>
+</main>
+
+<script src="js/wallet.js"></script>
+<script>
+  const logoutBtn = document.getElementById("logoutBtn");
+  logoutBtn.addEventListener("click", () => {
+    localStorage.removeItem("token");
+    window.location.href = "login.html";
+  });
+</script>
+
+</body>
+</html>
